@@ -30,11 +30,12 @@
 
 ---
 
-### 📊 Estatísticas no GitHub
+### 📊 Atividade no GitHub
 
 <div align="left">
-  <img height="160em" src="https://vercel.app"/>
-  <img height="160em" src="https://vercel.app"/>
+  <img src="https://demolab.com" alt="Sequência de contribuições" />
+  <br/>
+  <img src="https://vercel.app" alt="Gráfico de atividades" />
 </div>
 
 ---
