@@ -1,16 +1,45 @@
-## Hi there 👋
+# Olá! Eu sou o Matheus Santos 👋
 
-<!--
-**matheussilasantos/matheussilasantos** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Estudante do **2º ano** do curso técnico de **Desenvolvimento de Sistemas (DS)**.  
+💻 Focado em **Desenvolvimento Web** (Front-end e Back-end), layouts responsivos e lógica de programação.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Sobre mim
+- 🌱 Atualmente praticando: **HTML5, CSS3, Flexbox, Design Responsivo e Programação Back-end**
+- 📂 Construindo projetos práticos e exercícios das disciplinas do curso
+- 💡 Buscando evoluir cada vez mais como desenvolvedor e aprender novas ferramentas
+
+---
+
+### 🛠️ Tecnologias e Ferramentas
+
+<div align="left">
+  <img src="https://jsdelivr.net" height="40" alt="HTML5" />
+  <img width="12" />
+  <img src="https://jsdelivr.net" height="40" alt="CSS3" />
+  <img width="12" />
+  <img src="https://jsdelivr.net" height="40" alt="JavaScript" />
+  <img width="12" />
+  <img src="https://jsdelivr.net" height="40" alt="Git" />
+  <img width="12" />
+  <img src="https://jsdelivr.net" height="40" alt="GitHub" />
+  <img width="12" />
+  <img src="https://jsdelivr.net" height="40" alt="VS Code" />
+</div>
+
+---
+
+### 📊 Estatísticas no GitHub
+
+<div align="left">
+  <img height="160em" src="https://vercel.app"/>
+  <img height="160em" src="https://vercel.app"/>
+</div>
+
+---
+
+### 📌 Projetos em Destaque
+- 🔹 **[triSegundo](https://github.com)** — Primeiro repositório criado na disciplina de Programação Back-end.
+- 🔹 **[cartoesResponsivo](https://github.com)** — Prática de estilização e responsividade com HTML e CSS.
+- 🔹 **[flexbox](https://github.com)** — Estudos de posicionamento e layout moderno.
