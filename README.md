@@ -41,5 +41,5 @@
 
 ### 📌 Projetos em Destaque
 - 🔹 **[triSegundo](https://github.com)** — Primeiro repositório criado na disciplina de Programação Back-end.
-- 🔹 **[cartoesResponsivo](https://github.com)** — Prática de estilização e responsividade com HTML e CSS.
-- 🔹 **[flexbox](https://github.com)** — Estudos de posicionamento e layout moderno.
+- 🔹 **[livro1](https://github.com)** — Projeto desenvolvido com foco em estruturação e estilização web.
+- 🔹 **[povos](https://github.com)** — Página temática criada para prática de desenvolvimento e layout.
