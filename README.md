@@ -15,17 +15,12 @@
 ### 🛠️ Tecnologias e Ferramentas
 
 <div align="left">
-  <img src="https://jsdelivr.net" height="40" alt="HTML5" />
-  <img width="12" />
-  <img src="https://jsdelivr.net" height="40" alt="CSS3" />
-  <img width="12" />
-  <img src="https://jsdelivr.net" height="40" alt="JavaScript" />
-  <img width="12" />
-  <img src="https://jsdelivr.net" height="40" alt="Git" />
-  <img width="12" />
-  <img src="https://jsdelivr.net" height="40" alt="GitHub" />
-  <img width="12" />
-  <img src="https://jsdelivr.net" height="40" alt="VS Code" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
 </div>
 
 ---
@@ -33,14 +28,13 @@
 ### 📊 Atividade no GitHub
 
 <div align="left">
-  <img src="https://demolab.com" alt="Sequência de contribuições" />
-  <br/>
-  <img src="https://vercel.app" alt="Gráfico de atividades" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
 </div>
 
 ---
 
 ### 📌 Projetos em Destaque
-- 🔹 **[triSegundo](https://github.com)** — Primeiro repositório criado na disciplina de Programação Back-end.
-- 🔹 **[livro1](https://github.com)** — Projeto desenvolvido com foco em estruturação e estilização web.
-- 🔹 **[povos](https://github.com)** — Página temática criada para prática de desenvolvimento e layout.
+- 🔹 **[triSegundo](https://github.com/SEU-USUARIO/triSegundo)** — Primeiro repositório criado na disciplina de Programação Back-end.
+- 🔹 **[livro1](https://github.com/SEU-USUARIO/livro1)** — Projeto desenvolvido com foco em estruturação e estilização web.
+- 🔹 **[povos](https://github.com/SEU-USUARIO/povos)** — Página temática criada para prática de desenvolvimento e layout.
