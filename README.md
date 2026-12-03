@@ -25,13 +25,12 @@
 
 ---
 
-### 📊 Atividade no GitHub
+### 🎯 Foco Atual
 
 <div align="left">
-  <img src="https://img.shields.io/github/followers/SEU-USUARIO?label=Seguidores&style=for-the-badge&logo=github&color=181717" alt="Seguidores no GitHub" />
-  <img src="https://img.shields.io/github/stars/SEU-USUARIO?label=Estrelas&style=for-the-badge&logo=github&color=007ACC" alt="Estrelas no GitHub" />
-  <br/><br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SEU-USUARIO&theme=tokyonight" alt="Resumo de atividades no GitHub" />
+  <img src="https://img.shields.io/badge/Curso-Desenvolvimento_de_Sistemas-007ACC?style=for-the-badge" alt="Curso Desenvolvimento de Sistemas" />
+  <img src="https://img.shields.io/badge/Foco-Front--end_%26_Back--end-2EA44F?style=for-the-badge" alt="Foco Front-end e Back-end" />
+  <img src="https://img.shields.io/badge/Status-Construindo_Projetos-F7DF1E?style=for-the-badge&logoColor=black" alt="Status Construindo Projetos" />
 </div>
 
 ---
