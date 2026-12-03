@@ -1,6 +1,6 @@
 # Olá! Eu sou o Matheus Santos 👋
 
-🎓 Estudante do **2º ano** do curso técnico em **Desenvolvimento de Sistemas (DS)**.  
+🎓 Estudante do **2º ano** do curso técnico de **Desenvolvimento de Sistemas (DS)**.  
 💻 Focado em **Desenvolvimento Web** (Front-end e Back-end), layouts responsivos e lógica de programação.
 
 ---
@@ -28,8 +28,10 @@
 ### 📊 Atividade no GitHub
 
 <div align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU-USUARIO&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU-USUARIO&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens mais usadas" />
+  <img src="https://img.shields.io/github/followers/SEU-USUARIO?label=Seguidores&style=for-the-badge&logo=github&color=181717" alt="Seguidores no GitHub" />
+  <img src="https://img.shields.io/github/stars/SEU-USUARIO?label=Estrelas&style=for-the-badge&logo=github&color=007ACC" alt="Estrelas no GitHub" />
+  <br/><br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=SEU-USUARIO&theme=tokyonight" alt="Resumo de atividades no GitHub" />
 </div>
 
 ---
