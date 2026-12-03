@@ -1,6 +1,6 @@
 # Olá! Eu sou o Matheus Santos 👋
 
-🎓 Estudante do **2º ano** do curso técnico de **Desenvolvimento de Sistemas (DS)**.  
+🎓 Estudante do **2º ano** do curso técnico em **Desenvolvimento de Sistemas (DS)**.  
 💻 Focado em **Desenvolvimento Web** (Front-end e Back-end), layouts responsivos e lógica de programação.
 
 ---
